@@ -9,7 +9,8 @@ To initialise it, call the constructor with the first and last char in the range
 
 ### Examples
 ```Java
-new Word('a', 'z', 5);
+new Word('a', 'z');    // Without max length
+new Word('a', 'z', 5); // Max length of 5 chars
 ```
 **Matches**
 ```json
