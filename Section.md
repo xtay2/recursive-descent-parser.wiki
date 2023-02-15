@@ -14,17 +14,18 @@ The Section class is a terminal that matches any section enclosed in two symbols
 ### Examples
 
 ```java
-new Section('[', ']');
-new Section('"', '"', '\\');
+new Section('[', ']', '\\');
 ```
 **Matches**
 ```json
 "[]"
 "[some content]"
+"[other \]content]"
 ```
 
 **Fails**
 ```json
 "[]]"
 "]["
+"\[]"
 ```
