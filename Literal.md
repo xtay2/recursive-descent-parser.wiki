@@ -9,12 +9,19 @@ The `Literal` represents a terminal string in an EBNF which is a symbol that can
 
 - `firstMatch(String input): int`: returns the index of the first occurrence of the literal string in the input string, ignoring leading and trailing whitespaces. If there is no match, returns the length of the input string.
 
-### Example Matches
+### Examples
 ```Java
 new Literal("abc");
 ```
+**Matches**
 ```json
 "abc"
 " abc "
 "   abc"
+```
+**Fails**
+```json
+"ab c"
+"ab"
+"Hello"
 ```
