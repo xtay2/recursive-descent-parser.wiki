@@ -1,1 +1,1 @@
-Welcome to the recursive-descent-parser wiki!
+This wiki explains the basic usage of [rules](https://github.com/xtay2/recursive-descent-parser/wiki/Rule) and [rules](https://github.com/xtay2/recursive-descent-parser/wiki/Token) used in the parser.
