@@ -1,9 +1,9 @@
 ### Introduction
-The Ordered class is a multi-nonterminal collection that represents a sequence of tokens that should match the specified rules in the same order. It extends the MultiNonTerminalCollection abstract class and implements its abstract methods.
+`Ordered` is a non-terminal that represents a sequence of tokens that should match the specified rules in the same order as passed in the constructor.
 
 ### Constructors
-- `Ordered(Rule... rules)`: constructs an Ordered object with the given rules.
-- `Ordered(BiFunction<Ordered, Token[], TokenArray> tokenFactory, Rule... rules)`: constructs an Ordered object with the given rules and a token factory.
+- `Ordered(Rule... rules)`: Takes at least 2 rules.
+- `Ordered(BiFunction<Ordered, Token[], TokenArray> tokenFactory, Rule... rules)`: Like the default constructor but takes an additional factory-method to produce a token-array instance.
 
 ### Methods
 - `tokenize(String input): TokenArray`: tokenizes the input string according to the ordered sequence of rules.
