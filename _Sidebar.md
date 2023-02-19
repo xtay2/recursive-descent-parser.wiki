@@ -2,6 +2,7 @@
 - [Literal](https://github.com/xtay2/recursive-descent-parser/wiki/Literal)
 - [Word](https://github.com/xtay2/recursive-descent-parser/wiki/Word)
 - [Section](https://github.com/xtay2/recursive-descent-parser/wiki/Section)
+- [Pattern](https://github.com/xtay2/recursive-descent-parser/wiki/Pattern)
 
 ### Nonterminals
 - [Ordered](https://github.com/xtay2/recursive-descent-parser/wiki/Ordered)
