@@ -3,7 +3,7 @@
 
 ### Constructors
 - `Ordered(Rule... rules)`: Takes at least 2 rules.
-- `Ordered(BiFunction<Ordered, Token[], TokenArray> tokenFactory, Rule... rules)`: Like the default constructor but takes an additional factory-method to produce a token-array instance.
+- `Ordered(Function<Token[], TokenArray> tokenFactory, Rule... rules)`: Like the default constructor but takes an additional factory-method to produce a token-array instance.
 
 ### Methods
 - `tokenize(String input): TokenArray`: tokenizes the input string according to the ordered sequence of rules.
